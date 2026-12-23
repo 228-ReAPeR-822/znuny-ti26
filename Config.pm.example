@@ -1,0 +1,27 @@
+package Kernel::Config;
+
+use strict;
+use warnings;
+use utf8;
+
+sub Load {
+    my $Self = shift;
+
+    $Self->{DatabaseHost} = 'db';
+    $Self->{Database}     = 'znuny';
+    $Self->{DatabaseUser} = 'znuny';
+    $Self->{DatabasePw}   = 'CHANGE_ME_DB';
+    $Self->{DatabaseDSN}  = "DBI:mysql:database=$Self->{Database};host=$Self->{DatabaseHost};";
+
+    $Self->{Home}          = '/opt/otrs';
+    $Self->{FQDN}          = 'znuny.helpdesk.local';
+    $Self->{HttpType}      = 'https';
+    $Self->{CheckMXRecord} = 0;
+
+    return 1;
+}
+
+use Kernel::Config::Defaults;
+use parent qw(Kernel::Config::Defaults);
+
+1;

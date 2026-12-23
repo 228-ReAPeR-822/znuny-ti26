@@ -1,0 +1,6 @@
+.env
+Config.pm
+backups/
+*.key
+*.crt
+*.pem
