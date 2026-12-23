@@ -38,7 +38,7 @@ docker compose logs -f znuny
 ## Доступ
 
 - Панель агента: `https://znuny.helpdesk.local/` (редирект на `/otrs/index.pl`)
-- Портал клиента: `https://helpdesk.local`
+- Портал клиента: `https://znuny.helpdesk.local/otrs/customer.pl`
 - Первый вход: `root@localhost` / пароль `ZNUNY_ADMIN_PASSWORD` из `.env`
 - Почта (Mailpit): `http://127.0.0.1:8025/`
 
